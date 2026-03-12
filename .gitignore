@@ -1,0 +1,62 @@
+# Python cache
+
+**pycache**/
+*.py[cod]
+*$py.class
+
+# Virtual environment
+
+venv/
+env/
+.venv/
+
+# Environment variables (secrets)
+
+.env
+
+# VS Code settings
+
+.vscode/
+
+# Python compiled files
+
+*.pyo
+*.pyd
+__pycache__/
+.env
+.vscode/
+venv/
+__pycache__/
+.env
+.vscode/
+*.pyc
+*.pyc
+
+# Logs
+venv/
+*.log
+
+# Database files
+
+*.db
+*.sqlite3
+
+# OS files
+
+.DS_Store
+Thumbs.db
+
+# Upload folder (optional – if you don't want uploaded files in Git)
+
+uploads/
+
+# Python build files
+
+build/
+dist/
+*.egg-info/
+
+# Docker
+
+.dockerignore
+docker-compose.override.yml

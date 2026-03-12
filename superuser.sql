@@ -1,0 +1,1 @@
+update users SET is_superuser = true where email='siya@gmail.com';
